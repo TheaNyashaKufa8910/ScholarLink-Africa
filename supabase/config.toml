@@ -1,0 +1,7 @@
+project_id = "wvpyxxtcbpitzpcdyxkh"
+
+[functions.match-scholarships]
+verify_jwt = false
+
+[functions.check-deadlines]
+verify_jwt = false
